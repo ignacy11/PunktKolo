@@ -1,0 +1,14 @@
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/bin/Debug/net9.0/PunktKolo
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/bin/Debug/net9.0/PunktKolo.deps.json
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/bin/Debug/net9.0/PunktKolo.runtimeconfig.json
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/bin/Debug/net9.0/PunktKolo.dll
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/bin/Debug/net9.0/PunktKolo.pdb
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.GeneratedMSBuildEditorConfig.editorconfig
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.AssemblyInfoInputs.cache
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.AssemblyInfo.cs
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.csproj.CoreCompileInputs.cache
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.dll
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/refint/PunktKolo.dll
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.pdb
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/PunktKolo.genruntimeconfig.cache
+/home/ignacy/RiderProjects/PunktKolo/PunktKolo/obj/Debug/net9.0/ref/PunktKolo.dll
